@@ -1,0 +1,35 @@
+{
+  "description": "筛选后的有效双官能化反应数据",
+  "source": "data/260114 (原始数据)",
+  "filter_criteria": [
+    "missing_atoms = 0 (原子映射完整)",
+    "核心原子数为3或4 (有效双官能化反应)",
+    "排除5/6/7核心原子的复杂反应"
+  ],
+  "statistics": {
+    "total_original_reactions": 8919,
+    "total_filtered_reactions": 7812,
+    "retention_rate": "87.6%",
+    "valid_4_core": 7283,
+    "valid_3_core": 529,
+    "valid_4_core_percentage": "93.2%",
+    "valid_3_core_percentage": "6.8%"
+  },
+  "files": [
+    "alkene_reactions_yield_below10.json",
+    "alkene_reactions_yield_10to19.json",
+    "alkene_reactions_yield_20to29.json",
+    "alkene_reactions_yield_30to39.json",
+    "alkene_reactions_yield_40to49.json",
+    "alkene_reactions_yield_50to59.json",
+    "alkene_reactions_yield_60to69.json",
+    "alkene_reactions_yield_70to79.json",
+    "alkene_reactions_yield_80to89.json",
+    "alkene_reactions_yield_90to100.json"
+  ],
+  "additional_info": {
+    "core_atoms_info_field": "每个反应包含 _core_atoms_info 字段，记录核心原子数和类别",
+    "generation_date": "2026-01-14",
+    "generation_script": "filter_valid_reactions.py"
+  }
+}

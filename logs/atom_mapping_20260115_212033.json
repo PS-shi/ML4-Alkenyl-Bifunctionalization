@@ -1,0 +1,19 @@
+{
+  "original_reaction": "C1(C=CC=CC=1)C=C.C1(C=CC=CC=1)O.CNC>>C1(C=CC=CC=1)C(OC1C=CC=CC=1)CCNC",
+  "reactant_smiles": [
+    "C1(C=CC=CC=1)C=C",
+    "C1(C=CC=CC=1)O",
+    "CNC"
+  ],
+  "product_smiles": "C1(C=CC=CC=1)C(OC1C=CC=CC=1)CCNC",
+  "mapped_reaction": "",
+  "mapped_reactants_smiles": "",
+  "mapped_product_smiles": "c1([CH:6]([O:7][c:8]2[cH:9][cH:10][cH:11][cH:12][cH:13]2)[CH2:14][CH2:15][NH:16][CH3:17])[cH:1][cH:2][cH:3][cH:4][cH:5]1",
+  "confidence": 0.0,
+  "atom_mapping": {},
+  "product_num_atoms": 18,
+  "visualization_path": "logs/reaction_mapping_20260115_212033.png",
+  "success": false,
+  "error_message": "RXNMapper不可用，需要手动进行原子映射或安装rxnmapper包",
+  "timestamp": "20260115_212033"
+}

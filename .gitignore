@@ -1,0 +1,43 @@
+# Python虚拟环境
+ML4akyl-GNN_260112/
+venv/
+env/
+.env/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# 大型模型文件 (可选择性保留)
+# models/*.pt
+# models/backups/
+
+# 处理过的中间文件 (体积较大)
+processed/*.pkl
+processed/*.pt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# 日志文件 (可选择保留重要的)
+# logs/*.log
+# logs/*.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+

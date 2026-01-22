@@ -1,0 +1,1215 @@
+{
+  "batch_idx": 13,
+  "timestamp": "2026-01-16T21:37:52.611185",
+  "range": {
+    "catalyst_range": "21-40",
+    "reagent_range": "91-120"
+  },
+  "fixed_conditions": {
+    "anode": "graphite",
+    "cathode": "platinum",
+    "mode": "CCE"
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "predicted_yield": 90.1,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 2,
+      "predicted_yield": 89.46,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_120",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 3,
+      "predicted_yield": 89.42,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 4,
+      "predicted_yield": 89.26,
+      "catalyst": {
+        "id": "catalyst_30",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "reagent": {
+        "id": "reagent_120",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 5,
+      "predicted_yield": 89.11,
+      "catalyst": {
+        "id": "catalyst_39",
+        "smiles": "[K+].[Br-]",
+        "name": "KBr (溴化钾)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_4",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O",
+        "name": "TBAClO4 (四丁基高氯酸铵)"
+      }
+    },
+    {
+      "rank": 6,
+      "predicted_yield": 89.1,
+      "catalyst": {
+        "id": "catalyst_30",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 7,
+      "predicted_yield": 89.07,
+      "catalyst": {
+        "id": "catalyst_39",
+        "smiles": "[K+].[Br-]",
+        "name": "KBr (溴化钾)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 8,
+      "predicted_yield": 88.93,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 9,
+      "predicted_yield": 88.82,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_13",
+        "smiles": "C(C(F)(F)F)O",
+        "name": "TFE (三氟乙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 10,
+      "predicted_yield": 88.61,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_5",
+        "smiles": "C[N+](=O)[O-]",
+        "name": "MeNO2 (硝基甲烷)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 11,
+      "predicted_yield": 88.43,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_5",
+        "smiles": "C[N+](=O)[O-]",
+        "name": "MeNO2 (硝基甲烷)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_1",
+        "smiles": "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC",
+        "name": "TBABF4 (四丁基四氟硼酸铵)"
+      }
+    },
+    {
+      "rank": 12,
+      "predicted_yield": 88.37,
+      "catalyst": {
+        "id": "catalyst_30",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 13,
+      "predicted_yield": 88.34,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_4",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O",
+        "name": "TBAClO4 (四丁基高氯酸铵)"
+      }
+    },
+    {
+      "rank": 14,
+      "predicted_yield": 88.32,
+      "catalyst": {
+        "id": "catalyst_39",
+        "smiles": "[K+].[Br-]",
+        "name": "KBr (溴化钾)"
+      },
+      "reagent": {
+        "id": "reagent_120",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 15,
+      "predicted_yield": 88.32,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_13",
+        "smiles": "C(C(F)(F)F)O",
+        "name": "TFE (三氟乙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_1",
+        "smiles": "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC",
+        "name": "TBABF4 (四丁基四氟硼酸铵)"
+      }
+    },
+    {
+      "rank": 16,
+      "predicted_yield": 88.23,
+      "catalyst": {
+        "id": "catalyst_30",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_13",
+        "smiles": "C(C(F)(F)F)O",
+        "name": "TFE (三氟乙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 17,
+      "predicted_yield": 88.2,
+      "catalyst": {
+        "id": "catalyst_22",
+        "smiles": "[NH4+].[I-]",
+        "name": "NH4I (碘化铵)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_13",
+        "smiles": "C(C(F)(F)F)O",
+        "name": "TFE (三氟乙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_4",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O",
+        "name": "TBAClO4 (四丁基高氯酸铵)"
+      }
+    },
+    {
+      "rank": 18,
+      "predicted_yield": 88.19,
+      "catalyst": {
+        "id": "catalyst_22",
+        "smiles": "[NH4+].[I-]",
+        "name": "NH4I (碘化铵)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_5",
+        "smiles": "C[N+](=O)[O-]",
+        "name": "MeNO2 (硝基甲烷)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_4",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O",
+        "name": "TBAClO4 (四丁基高氯酸铵)"
+      }
+    },
+    {
+      "rank": 19,
+      "predicted_yield": 88.17,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_3",
+        "smiles": "CC#N",
+        "name": "MeCN (乙腈)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 20,
+      "predicted_yield": 88.12,
+      "catalyst": {
+        "id": "catalyst_30",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "reagent": {
+        "id": "reagent_120",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_4",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O",
+        "name": "TBAClO4 (四丁基高氯酸铵)"
+      }
+    },
+    {
+      "rank": 21,
+      "predicted_yield": 88.12,
+      "catalyst": {
+        "id": "catalyst_30",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_4",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O",
+        "name": "TBAClO4 (四丁基高氯酸铵)"
+      }
+    },
+    {
+      "rank": 22,
+      "predicted_yield": 88.08,
+      "catalyst": {
+        "id": "catalyst_30",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_1",
+        "smiles": "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC",
+        "name": "TBABF4 (四丁基四氟硼酸铵)"
+      }
+    },
+    {
+      "rank": 23,
+      "predicted_yield": 88.02,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_120",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "solvent": {
+        "id": "solvent_3",
+        "smiles": "CC#N",
+        "name": "MeCN (乙腈)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 24,
+      "predicted_yield": 87.94,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_1",
+        "smiles": "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC",
+        "name": "TBABF4 (四丁基四氟硼酸铵)"
+      }
+    },
+    {
+      "rank": 25,
+      "predicted_yield": 87.89,
+      "catalyst": {
+        "id": "catalyst_39",
+        "smiles": "[K+].[Br-]",
+        "name": "KBr (溴化钾)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_13",
+        "smiles": "C(C(F)(F)F)O",
+        "name": "TFE (三氟乙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_4",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O",
+        "name": "TBAClO4 (四丁基高氯酸铵)"
+      }
+    },
+    {
+      "rank": 26,
+      "predicted_yield": 87.8,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_120",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_4",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O",
+        "name": "TBAClO4 (四丁基高氯酸铵)"
+      }
+    },
+    {
+      "rank": 27,
+      "predicted_yield": 87.75,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_20",
+        "smiles": "CN(C)[P](=O)(N(C)C)N(C)C",
+        "name": "HMPA"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 28,
+      "predicted_yield": 87.75,
+      "catalyst": {
+        "id": "catalyst_39",
+        "smiles": "[K+].[Br-]",
+        "name": "KBr (溴化钾)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_3",
+        "smiles": "[Li+].[O-]Cl(=O)(=O)=O",
+        "name": "LiClO4 (高氯酸锂)"
+      }
+    },
+    {
+      "rank": 29,
+      "predicted_yield": 87.74,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_103",
+        "smiles": "CC[Si](CC)CC",
+        "name": "reagent_103"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_1",
+        "smiles": "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC",
+        "name": "TBABF4 (四丁基四氟硼酸铵)"
+      }
+    },
+    {
+      "rank": 30,
+      "predicted_yield": 87.62,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_114",
+        "smiles": "CC[SiH](CC)CC",
+        "name": "reagent_114"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_1",
+        "smiles": "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC",
+        "name": "TBABF4 (四丁基四氟硼酸铵)"
+      }
+    },
+    {
+      "rank": 31,
+      "predicted_yield": 87.57,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_5",
+        "smiles": "C[N+](=O)[O-]",
+        "name": "MeNO2 (硝基甲烷)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_2",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F",
+        "name": "TBAPF6 (四丁基六氟磷酸铵)"
+      }
+    },
+    {
+      "rank": 32,
+      "predicted_yield": 87.56,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_20",
+        "smiles": "CN(C)[P](=O)(N(C)C)N(C)C",
+        "name": "HMPA"
+      },
+      "electrolyte": {
+        "id": "electrolyte_1",
+        "smiles": "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC",
+        "name": "TBABF4 (四丁基四氟硼酸铵)"
+      }
+    },
+    {
+      "rank": 33,
+      "predicted_yield": 87.55,
+      "catalyst": {
+        "id": "catalyst_30",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "reagent": {
+        "id": "reagent_120",
+        "smiles": "[Cl-].[Cl-].[Co+2]",
+        "name": "CoCl2 (氯化钴)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_3",
+        "smiles": "[Li+].[O-]Cl(=O)(=O)=O",
+        "name": "LiClO4 (高氯酸锂)"
+      }
+    },
+    {
+      "rank": 34,
+      "predicted_yield": 87.48,
+      "catalyst": {
+        "id": "catalyst_40",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_5",
+        "smiles": "C[N+](=O)[O-]",
+        "name": "MeNO2 (硝基甲烷)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_4",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O",
+        "name": "TBAClO4 (四丁基高氯酸铵)"
+      }
+    },
+    {
+      "rank": 35,
+      "predicted_yield": 87.45,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_103",
+        "smiles": "CC[Si](CC)CC",
+        "name": "reagent_103"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_2",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F",
+        "name": "TBAPF6 (四丁基六氟磷酸铵)"
+      }
+    },
+    {
+      "rank": 36,
+      "predicted_yield": 87.41,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_3",
+        "smiles": "CC#N",
+        "name": "MeCN (乙腈)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_1",
+        "smiles": "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC",
+        "name": "TBABF4 (四丁基四氟硼酸铵)"
+      }
+    },
+    {
+      "rank": 37,
+      "predicted_yield": 87.37,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_3",
+        "smiles": "CC#N",
+        "name": "MeCN (乙腈)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 38,
+      "predicted_yield": 87.34,
+      "catalyst": {
+        "id": "catalyst_40",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_13",
+        "smiles": "C(C(F)(F)F)O",
+        "name": "TFE (三氟乙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_4",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O",
+        "name": "TBAClO4 (四丁基高氯酸铵)"
+      }
+    },
+    {
+      "rank": 39,
+      "predicted_yield": 87.29,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_13",
+        "smiles": "C(C(F)(F)F)O",
+        "name": "TFE (三氟乙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_2",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F",
+        "name": "TBAPF6 (四丁基六氟磷酸铵)"
+      }
+    },
+    {
+      "rank": 40,
+      "predicted_yield": 87.27,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_3",
+        "smiles": "CC#N",
+        "name": "MeCN (乙腈)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_2",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F",
+        "name": "TBAPF6 (四丁基六氟磷酸铵)"
+      }
+    },
+    {
+      "rank": 41,
+      "predicted_yield": 87.21,
+      "catalyst": {
+        "id": "catalyst_33",
+        "smiles": "C1=CC=C2C(=C1)C3=CC=CC=C3N2C4=C(C(=C(C(=C4C#N)C#N)N5C6=CC=CC=C6C7=CC=CC=C75)N8C9=CC=CC=C9C1=CC=CC=C18)N1C2=CC=CC=C2C2=CC=CC=C21",
+        "name": "catalyst_33"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_3",
+        "smiles": "CC#N",
+        "name": "MeCN (乙腈)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 42,
+      "predicted_yield": 87.19,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_104",
+        "smiles": "B(B(O)O)(O)O",
+        "name": "reagent_104"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 43,
+      "predicted_yield": 87.17,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_106",
+        "smiles": "Sc1ccccc1",
+        "name": "reagent_106"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 44,
+      "predicted_yield": 87.14,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_114",
+        "smiles": "CC[SiH](CC)CC",
+        "name": "reagent_114"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_2",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F",
+        "name": "TBAPF6 (四丁基六氟磷酸铵)"
+      }
+    },
+    {
+      "rank": 45,
+      "predicted_yield": 87.12,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_17",
+        "smiles": "CCOCC",
+        "name": "Et2O (乙醚)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 46,
+      "predicted_yield": 87.03,
+      "catalyst": {
+        "id": "catalyst_35",
+        "smiles": "[Na+].[I-]",
+        "name": "NaI (碘化钠)"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_9",
+        "smiles": "OC(C(F)(F)F)C(F)(F)F",
+        "name": "HFIP (六氟异丙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_2",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F",
+        "name": "TBAPF6 (四丁基六氟磷酸铵)"
+      }
+    },
+    {
+      "rank": 47,
+      "predicted_yield": 87.01,
+      "catalyst": {
+        "id": "catalyst_39",
+        "smiles": "[K+].[Br-]",
+        "name": "KBr (溴化钾)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_13",
+        "smiles": "C(C(F)(F)F)O",
+        "name": "TFE (三氟乙醇)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_3",
+        "smiles": "[Li+].[O-]Cl(=O)(=O)=O",
+        "name": "LiClO4 (高氯酸锂)"
+      }
+    },
+    {
+      "rank": 48,
+      "predicted_yield": 86.99,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_2",
+        "smiles": "CC(C)(C)OC",
+        "name": "MTBE (甲基叔丁基醚)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_5",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "name": "TBAI (四丁基碘化铵)"
+      }
+    },
+    {
+      "rank": 49,
+      "predicted_yield": 86.99,
+      "catalyst": {
+        "id": "catalyst_24",
+        "smiles": "C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N",
+        "name": "catalyst_24"
+      },
+      "reagent": {
+        "id": "reagent_97",
+        "smiles": "Ic1ccccc1",
+        "name": "PhI (碘苯)"
+      },
+      "solvent": {
+        "id": "solvent_17",
+        "smiles": "CCOCC",
+        "name": "Et2O (乙醚)"
+      },
+      "electrolyte": {
+        "id": "electrolyte_1",
+        "smiles": "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC",
+        "name": "TBABF4 (四丁基四氟硼酸铵)"
+      }
+    },
+    {
+      "rank": 50,
+      "predicted_yield": 86.98,
+      "catalyst": {
+        "id": "catalyst_22",
+        "smiles": "[NH4+].[I-]",
+        "name": "NH4I (碘化铵)"
+      },
+      "reagent": {
+        "id": "reagent_94",
+        "smiles": "[K+].[I-]",
+        "name": "KI (碘化钾)"
+      },
+      "solvent": {
+        "id": "solvent_20",
+        "smiles": "CN(C)[P](=O)(N(C)C)N(C)C",
+        "name": "HMPA"
+      },
+      "electrolyte": {
+        "id": "electrolyte_3",
+        "smiles": "[Li+].[O-]Cl(=O)(=O)=O",
+        "name": "LiClO4 (高氯酸锂)"
+      }
+    }
+  ]
+}

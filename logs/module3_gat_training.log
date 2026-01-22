@@ -1,0 +1,137 @@
+2026-01-16 14:18:52,303 - INFO - ============================================================
+2026-01-16 14:18:52,303 - INFO - Module 3: GAT训练与5-Fold交叉验证 (v2.0)
+2026-01-16 14:18:52,304 - INFO - ============================================================
+2026-01-16 14:18:52,304 - INFO - 设备: cuda
+2026-01-16 14:18:52,304 - INFO - 数据集大小: 7575
+2026-01-16 14:18:52,304 - INFO - 早停指标: spearman
+2026-01-16 14:18:52,305 - INFO - 
+========================================
+2026-01-16 14:18:52,305 - INFO - Fold 1/5
+2026-01-16 14:18:52,305 - INFO - ========================================
+2026-01-16 14:18:52,306 - INFO - 训练集: 6060, 验证集: 1515
+2026-01-16 14:18:58,887 - INFO - Epoch   1 | Train Loss: 0.1322 | Val MAE: 17.85% | Val R²: 0.1320 | Val Spearman: 0.3927 | Val Pearson: 0.4010
+2026-01-16 14:19:48,845 - INFO - Epoch  10 | Train Loss: 0.0939 | Val MAE: 16.92% | Val R²: 0.2087 | Val Spearman: 0.4897 | Val Pearson: 0.4942
+2026-01-16 14:20:43,607 - INFO - Epoch  20 | Train Loss: 0.0793 | Val MAE: 16.08% | Val R²: 0.2757 | Val Spearman: 0.5425 | Val Pearson: 0.5528
+2026-01-16 14:21:37,982 - INFO - Epoch  30 | Train Loss: 0.0729 | Val MAE: 15.77% | Val R²: 0.3032 | Val Spearman: 0.5512 | Val Pearson: 0.5575
+2026-01-16 14:22:32,477 - INFO - Epoch  40 | Train Loss: 0.0654 | Val MAE: 15.40% | Val R²: 0.3181 | Val Spearman: 0.5650 | Val Pearson: 0.5698
+2026-01-16 14:23:27,571 - INFO - Epoch  50 | Train Loss: 0.0608 | Val MAE: 15.41% | Val R²: 0.3208 | Val Spearman: 0.5635 | Val Pearson: 0.5690
+2026-01-16 14:24:22,088 - INFO - Epoch  60 | Train Loss: 0.0557 | Val MAE: 15.57% | Val R²: 0.2747 | Val Spearman: 0.5583 | Val Pearson: 0.5614
+2026-01-16 14:25:00,938 - INFO - Early stopping at epoch 67 (Spearman未改善)
+2026-01-16 14:25:00,938 - INFO - 
+Fold 1 最佳验证集性能:
+2026-01-16 14:25:00,939 - INFO -   MAE: 15.33%
+2026-01-16 14:25:00,939 - INFO -   RMSE: 19.37%
+2026-01-16 14:25:00,939 - INFO -   R²: 0.3283
+2026-01-16 14:25:00,939 - INFO -   Pearson: 0.5767
+2026-01-16 14:25:00,939 - INFO -   Spearman: 0.5710
+2026-01-16 14:25:00,939 - INFO - 
+========================================
+2026-01-16 14:25:00,939 - INFO - Fold 2/5
+2026-01-16 14:25:00,939 - INFO - ========================================
+2026-01-16 14:25:00,939 - INFO - 训练集: 6060, 验证集: 1515
+2026-01-16 14:25:06,648 - INFO - Epoch   1 | Train Loss: 0.1343 | Val MAE: 18.15% | Val R²: 0.0837 | Val Spearman: 0.3732 | Val Pearson: 0.3781
+2026-01-16 14:25:58,336 - INFO - Epoch  10 | Train Loss: 0.0926 | Val MAE: 17.04% | Val R²: 0.2169 | Val Spearman: 0.4706 | Val Pearson: 0.4741
+2026-01-16 14:26:55,073 - INFO - Epoch  20 | Train Loss: 0.0787 | Val MAE: 16.64% | Val R²: 0.2332 | Val Spearman: 0.4965 | Val Pearson: 0.5027
+2026-01-16 14:27:49,365 - INFO - Epoch  30 | Train Loss: 0.0707 | Val MAE: 16.05% | Val R²: 0.2850 | Val Spearman: 0.5389 | Val Pearson: 0.5364
+2026-01-16 14:28:44,157 - INFO - Epoch  40 | Train Loss: 0.0650 | Val MAE: 15.98% | Val R²: 0.2724 | Val Spearman: 0.5375 | Val Pearson: 0.5429
+2026-01-16 14:29:39,080 - INFO - Epoch  50 | Train Loss: 0.0613 | Val MAE: 15.63% | Val R²: 0.2955 | Val Spearman: 0.5643 | Val Pearson: 0.5608
+2026-01-16 14:30:33,992 - INFO - Epoch  60 | Train Loss: 0.0569 | Val MAE: 15.50% | Val R²: 0.2807 | Val Spearman: 0.5589 | Val Pearson: 0.5610
+2026-01-16 14:31:28,926 - INFO - Epoch  70 | Train Loss: 0.0527 | Val MAE: 15.48% | Val R²: 0.2856 | Val Spearman: 0.5568 | Val Pearson: 0.5572
+2026-01-16 14:32:23,687 - INFO - Epoch  80 | Train Loss: 0.0498 | Val MAE: 15.26% | Val R²: 0.2860 | Val Spearman: 0.5735 | Val Pearson: 0.5707
+2026-01-16 14:33:18,502 - INFO - Epoch  90 | Train Loss: 0.0463 | Val MAE: 15.47% | Val R²: 0.2631 | Val Spearman: 0.5512 | Val Pearson: 0.5524
+2026-01-16 14:34:13,311 - INFO - Epoch 100 | Train Loss: 0.0436 | Val MAE: 15.11% | Val R²: 0.2893 | Val Spearman: 0.5681 | Val Pearson: 0.5689
+2026-01-16 14:34:13,311 - INFO - Early stopping at epoch 100 (Spearman未改善)
+2026-01-16 14:34:13,311 - INFO - 
+Fold 2 最佳验证集性能:
+2026-01-16 14:34:13,311 - INFO -   MAE: 15.26%
+2026-01-16 14:34:13,312 - INFO -   RMSE: 19.96%
+2026-01-16 14:34:13,312 - INFO -   R²: 0.2860
+2026-01-16 14:34:13,312 - INFO -   Pearson: 0.5707
+2026-01-16 14:34:13,312 - INFO -   Spearman: 0.5735
+2026-01-16 14:34:13,312 - INFO - 
+========================================
+2026-01-16 14:34:13,312 - INFO - Fold 3/5
+2026-01-16 14:34:13,312 - INFO - ========================================
+2026-01-16 14:34:13,312 - INFO - 训练集: 6060, 验证集: 1515
+2026-01-16 14:34:18,906 - INFO - Epoch   1 | Train Loss: 0.1318 | Val MAE: 18.25% | Val R²: 0.0492 | Val Spearman: 0.3499 | Val Pearson: 0.3602
+2026-01-16 14:35:08,581 - INFO - Epoch  10 | Train Loss: 0.0937 | Val MAE: 17.01% | Val R²: 0.1955 | Val Spearman: 0.4641 | Val Pearson: 0.4631
+2026-01-16 14:36:03,293 - INFO - Epoch  20 | Train Loss: 0.0808 | Val MAE: 16.41% | Val R²: 0.2320 | Val Spearman: 0.4963 | Val Pearson: 0.4941
+2026-01-16 14:36:58,176 - INFO - Epoch  30 | Train Loss: 0.0717 | Val MAE: 16.25% | Val R²: 0.2275 | Val Spearman: 0.5097 | Val Pearson: 0.5140
+2026-01-16 14:37:52,712 - INFO - Epoch  40 | Train Loss: 0.0661 | Val MAE: 15.62% | Val R²: 0.2596 | Val Spearman: 0.5273 | Val Pearson: 0.5314
+2026-01-16 14:38:50,441 - INFO - Epoch  50 | Train Loss: 0.0610 | Val MAE: 15.41% | Val R²: 0.2641 | Val Spearman: 0.5388 | Val Pearson: 0.5400
+2026-01-16 14:39:48,357 - INFO - Epoch  60 | Train Loss: 0.0559 | Val MAE: 15.58% | Val R²: 0.2395 | Val Spearman: 0.5343 | Val Pearson: 0.5406
+2026-01-16 14:40:47,762 - INFO - Epoch  70 | Train Loss: 0.0517 | Val MAE: 15.38% | Val R²: 0.2465 | Val Spearman: 0.5351 | Val Pearson: 0.5395
+2026-01-16 14:41:45,802 - INFO - Epoch  80 | Train Loss: 0.0494 | Val MAE: 14.98% | Val R²: 0.2799 | Val Spearman: 0.5621 | Val Pearson: 0.5642
+2026-01-16 14:42:43,818 - INFO - Epoch  90 | Train Loss: 0.0485 | Val MAE: 15.01% | Val R²: 0.2696 | Val Spearman: 0.5585 | Val Pearson: 0.5575
+2026-01-16 14:43:46,097 - INFO - Epoch 100 | Train Loss: 0.0458 | Val MAE: 15.06% | Val R²: 0.2626 | Val Spearman: 0.5532 | Val Pearson: 0.5552
+2026-01-16 14:44:24,900 - INFO - Early stopping at epoch 106 (Spearman未改善)
+2026-01-16 14:44:24,900 - INFO - 
+Fold 3 最佳验证集性能:
+2026-01-16 14:44:24,900 - INFO -   MAE: 15.03%
+2026-01-16 14:44:24,900 - INFO -   RMSE: 19.81%
+2026-01-16 14:44:24,900 - INFO -   R²: 0.2656
+2026-01-16 14:44:24,900 - INFO -   Pearson: 0.5633
+2026-01-16 14:44:24,900 - INFO -   Spearman: 0.5630
+2026-01-16 14:44:24,900 - INFO - 
+========================================
+2026-01-16 14:44:24,900 - INFO - Fold 4/5
+2026-01-16 14:44:24,901 - INFO - ========================================
+2026-01-16 14:44:24,901 - INFO - 训练集: 6060, 验证集: 1515
+2026-01-16 14:44:30,840 - INFO - Epoch   1 | Train Loss: 0.1336 | Val MAE: 17.57% | Val R²: 0.1338 | Val Spearman: 0.4058 | Val Pearson: 0.4108
+2026-01-16 14:45:26,616 - INFO - Epoch  10 | Train Loss: 0.0956 | Val MAE: 16.72% | Val R²: 0.2403 | Val Spearman: 0.5027 | Val Pearson: 0.5040
+2026-01-16 14:46:39,084 - INFO - Epoch  20 | Train Loss: 0.0829 | Val MAE: 15.77% | Val R²: 0.2680 | Val Spearman: 0.5336 | Val Pearson: 0.5269
+2026-01-16 14:47:44,847 - INFO - Epoch  30 | Train Loss: 0.0730 | Val MAE: 15.59% | Val R²: 0.2861 | Val Spearman: 0.5367 | Val Pearson: 0.5380
+2026-01-16 14:48:43,462 - INFO - Epoch  40 | Train Loss: 0.0692 | Val MAE: 15.16% | Val R²: 0.3063 | Val Spearman: 0.5585 | Val Pearson: 0.5567
+2026-01-16 14:49:42,235 - INFO - Epoch  50 | Train Loss: 0.0618 | Val MAE: 15.22% | Val R²: 0.2805 | Val Spearman: 0.5577 | Val Pearson: 0.5528
+2026-01-16 14:50:40,933 - INFO - Epoch  60 | Train Loss: 0.0594 | Val MAE: 15.08% | Val R²: 0.3006 | Val Spearman: 0.5681 | Val Pearson: 0.5638
+2026-01-16 14:51:39,577 - INFO - Epoch  70 | Train Loss: 0.0551 | Val MAE: 14.92% | Val R²: 0.3089 | Val Spearman: 0.5700 | Val Pearson: 0.5699
+2026-01-16 14:52:38,033 - INFO - Epoch  80 | Train Loss: 0.0526 | Val MAE: 15.06% | Val R²: 0.3010 | Val Spearman: 0.5628 | Val Pearson: 0.5607
+2026-01-16 14:53:36,643 - INFO - Epoch  90 | Train Loss: 0.0489 | Val MAE: 14.78% | Val R²: 0.3036 | Val Spearman: 0.5766 | Val Pearson: 0.5741
+2026-01-16 14:54:35,459 - INFO - Epoch 100 | Train Loss: 0.0461 | Val MAE: 14.74% | Val R²: 0.3078 | Val Spearman: 0.5765 | Val Pearson: 0.5753
+2026-01-16 14:55:33,912 - INFO - Epoch 110 | Train Loss: 0.0439 | Val MAE: 14.77% | Val R²: 0.2964 | Val Spearman: 0.5744 | Val Pearson: 0.5754
+2026-01-16 14:55:56,634 - INFO - Early stopping at epoch 114 (Spearman未改善)
+2026-01-16 14:55:56,634 - INFO - 
+Fold 4 最佳验证集性能:
+2026-01-16 14:55:56,634 - INFO -   MAE: 14.68%
+2026-01-16 14:55:56,634 - INFO -   RMSE: 19.43%
+2026-01-16 14:55:56,634 - INFO -   R²: 0.3100
+2026-01-16 14:55:56,634 - INFO -   Pearson: 0.5790
+2026-01-16 14:55:56,635 - INFO -   Spearman: 0.5806
+2026-01-16 14:55:56,635 - INFO - 
+========================================
+2026-01-16 14:55:56,635 - INFO - Fold 5/5
+2026-01-16 14:55:56,635 - INFO - ========================================
+2026-01-16 14:55:56,635 - INFO - 训练集: 6060, 验证集: 1515
+2026-01-16 14:56:02,606 - INFO - Epoch   1 | Train Loss: 0.1347 | Val MAE: 17.83% | Val R²: 0.0525 | Val Spearman: 0.3696 | Val Pearson: 0.3734
+2026-01-16 14:56:53,691 - INFO - Epoch  10 | Train Loss: 0.0947 | Val MAE: 16.09% | Val R²: 0.2143 | Val Spearman: 0.4680 | Val Pearson: 0.4678
+2026-01-16 14:57:50,386 - INFO - Epoch  20 | Train Loss: 0.0816 | Val MAE: 15.57% | Val R²: 0.2547 | Val Spearman: 0.5154 | Val Pearson: 0.5153
+2026-01-16 14:58:47,004 - INFO - Epoch  30 | Train Loss: 0.0748 | Val MAE: 14.97% | Val R²: 0.2849 | Val Spearman: 0.5386 | Val Pearson: 0.5421
+2026-01-16 14:59:43,755 - INFO - Epoch  40 | Train Loss: 0.0680 | Val MAE: 14.96% | Val R²: 0.2894 | Val Spearman: 0.5384 | Val Pearson: 0.5400
+2026-01-16 15:00:41,400 - INFO - Epoch  50 | Train Loss: 0.0625 | Val MAE: 14.77% | Val R²: 0.2812 | Val Spearman: 0.5568 | Val Pearson: 0.5562
+2026-01-16 15:01:39,327 - INFO - Epoch  60 | Train Loss: 0.0579 | Val MAE: 14.78% | Val R²: 0.2655 | Val Spearman: 0.5507 | Val Pearson: 0.5504
+2026-01-16 15:02:36,766 - INFO - Epoch  70 | Train Loss: 0.0542 | Val MAE: 14.64% | Val R²: 0.2691 | Val Spearman: 0.5602 | Val Pearson: 0.5557
+2026-01-16 15:03:35,515 - INFO - Epoch  80 | Train Loss: 0.0518 | Val MAE: 14.51% | Val R²: 0.2955 | Val Spearman: 0.5635 | Val Pearson: 0.5573
+2026-01-16 15:04:32,481 - INFO - Epoch  90 | Train Loss: 0.0487 | Val MAE: 14.57% | Val R²: 0.2507 | Val Spearman: 0.5557 | Val Pearson: 0.5519
+2026-01-16 15:05:28,530 - INFO - Epoch 100 | Train Loss: 0.0458 | Val MAE: 14.70% | Val R²: 0.2439 | Val Spearman: 0.5533 | Val Pearson: 0.5498
+2026-01-16 15:05:33,829 - INFO - Early stopping at epoch 101 (Spearman未改善)
+2026-01-16 15:05:33,829 - INFO - 
+Fold 5 最佳验证集性能:
+2026-01-16 15:05:33,829 - INFO -   MAE: 14.45%
+2026-01-16 15:05:33,829 - INFO -   RMSE: 19.06%
+2026-01-16 15:05:33,829 - INFO -   R²: 0.2893
+2026-01-16 15:05:33,829 - INFO -   Pearson: 0.5676
+2026-01-16 15:05:33,829 - INFO -   Spearman: 0.5725
+2026-01-16 15:05:33,829 - INFO - 
+============================================================
+2026-01-16 15:05:33,829 - INFO - 5-Fold 交叉验证汇总
+2026-01-16 15:05:33,829 - INFO - ============================================================
+2026-01-16 15:05:33,830 - INFO - MAE:      14.95% ± 0.34%
+2026-01-16 15:05:33,830 - INFO - RMSE:     19.53% ± 0.32%
+2026-01-16 15:05:33,830 - INFO - R²:       0.2958 ± 0.0215
+2026-01-16 15:05:33,830 - INFO - Pearson:  0.5714 ± 0.0058
+2026-01-16 15:05:33,830 - INFO - Spearman: 0.5721 ± 0.0056
+2026-01-16 15:05:33,849 - INFO - 
+最佳模型 (Fold 4) 已保存: J:\lei's group\AI4S\ML4Akyl-Bifun_260115\models\best_gat_model.pt
+2026-01-16 15:05:33,850 - INFO - ============================================================
+2026-01-16 15:05:33,850 - INFO - Module 3 完成!
+2026-01-16 15:05:33,850 - INFO - ============================================================

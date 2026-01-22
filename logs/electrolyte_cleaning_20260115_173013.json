@@ -1,0 +1,286 @@
+{
+  "timestamp": "2026-01-15T17:30:13.462634",
+  "summary": {
+    "total_files_processed": 10,
+    "total_reactions_processed": 7812,
+    "total_reactions_affected": 2725,
+    "total_catalysts_removed": 144,
+    "total_reagents_removed": 2647,
+    "all_removed_electrolytes": {
+      "catalysts": {
+        "CC[N+](CC)(CC)CC.[Cl-]": 32,
+        "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 38,
+        "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 10,
+        "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 25,
+        "[Cl-].CCCC[N+](CCCC)(CCCC)CCCC": 6,
+        "CC[N+](CC)(CC)CC.[I-]": 4,
+        "[Li+].[O-]Cl(=O)(=O)=O": 16,
+        "CCCC[N+](CCCC)(CCCC)CCCC.[Br-]": 4,
+        "CC[N+](CC)(CC)CC.F[P-](F)(F)(F)(F)F": 1,
+        "CCCC[N+](CCCC)(CCCC)CCCC.CC([O-])=O": 5,
+        "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O": 2,
+        "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F": 1
+      },
+      "reagents": {
+        "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 902,
+        "CC[N+](CC)(CC)CC.[Cl-]": 52,
+        "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 99,
+        "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F": 309,
+        "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O": 127,
+        "CCCC[N+](CCCC)(CCCC)CCCC.[Br-]": 143,
+        "CC[N+](CC)(CC)CC.[O-]Cl(=O)(=O)=O": 39,
+        "[B-](F)(F)(F)F.CC[N+](CC)(CC)CC": 125,
+        "CCCC[N+](CCCC)(CCCC)CCCC.CC([O-])=O": 124,
+        "CC[N+](CC)(CC)CC.F[P-](F)(F)(F)(F)F": 68,
+        "[Cl-].CC[N+](CC)(CC)CC": 9,
+        "[Li+].[O-]Cl(=O)(=O)=O": 256,
+        "[Li+].[B-](F)(F)(F)F": 18,
+        "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 214,
+        "[I-].CC[N+](CC)(CC)CC": 27,
+        "[Na+].[Cl-]": 91,
+        "CC[N+](CC)(CC)CC.[Br-]": 28,
+        "[Cl-].CCCC[N+](CCCC)(CCCC)CCCC": 15,
+        "[Li+].F[P-](F)(F)(F)(F)F": 1
+      }
+    }
+  },
+  "file_details": [
+    {
+      "filename": "alkene_reactions_yield_10to19.json",
+      "total_reactions": 335,
+      "reactions_with_removed_electrolytes": 0,
+      "total_catalysts_removed": 0,
+      "total_reagents_removed": 0,
+      "removed_electrolytes": {
+        "catalysts": {},
+        "reagents": {}
+      }
+    },
+    {
+      "filename": "alkene_reactions_yield_20to29.json",
+      "total_reactions": 465,
+      "reactions_with_removed_electrolytes": 0,
+      "total_catalysts_removed": 0,
+      "total_reagents_removed": 0,
+      "removed_electrolytes": {
+        "catalysts": {},
+        "reagents": {}
+      }
+    },
+    {
+      "filename": "alkene_reactions_yield_30to39.json",
+      "total_reactions": 762,
+      "reactions_with_removed_electrolytes": 0,
+      "total_catalysts_removed": 0,
+      "total_reagents_removed": 0,
+      "removed_electrolytes": {
+        "catalysts": {},
+        "reagents": {}
+      }
+    },
+    {
+      "filename": "alkene_reactions_yield_40to49.json",
+      "total_reactions": 992,
+      "reactions_with_removed_electrolytes": 0,
+      "total_catalysts_removed": 0,
+      "total_reagents_removed": 0,
+      "removed_electrolytes": {
+        "catalysts": {},
+        "reagents": {}
+      }
+    },
+    {
+      "filename": "alkene_reactions_yield_50to59.json",
+      "total_reactions": 1127,
+      "reactions_with_removed_electrolytes": 0,
+      "total_catalysts_removed": 0,
+      "total_reagents_removed": 0,
+      "removed_electrolytes": {
+        "catalysts": {},
+        "reagents": {}
+      }
+    },
+    {
+      "filename": "alkene_reactions_yield_60to69.json",
+      "total_reactions": 1084,
+      "reactions_with_removed_electrolytes": 444,
+      "total_catalysts_removed": 19,
+      "total_reagents_removed": 438,
+      "removed_electrolytes": {
+        "catalysts": {
+          "CC[N+](CC)(CC)CC.[Cl-]": 5,
+          "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 3,
+          "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 4,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 2,
+          "[Cl-].CCCC[N+](CCCC)(CCCC)CCCC": 1,
+          "CC[N+](CC)(CC)CC.[I-]": 4
+        },
+        "reagents": {
+          "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 120,
+          "CC[N+](CC)(CC)CC.[Cl-]": 12,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 32,
+          "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F": 64,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O": 24,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[Br-]": 15,
+          "CC[N+](CC)(CC)CC.[O-]Cl(=O)(=O)=O": 12,
+          "[B-](F)(F)(F)F.CC[N+](CC)(CC)CC": 31,
+          "CCCC[N+](CCCC)(CCCC)CCCC.CC([O-])=O": 20,
+          "CC[N+](CC)(CC)CC.F[P-](F)(F)(F)(F)F": 18,
+          "[Cl-].CC[N+](CC)(CC)CC": 1,
+          "[Li+].[O-]Cl(=O)(=O)=O": 30,
+          "[Li+].[B-](F)(F)(F)F": 1,
+          "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 17,
+          "[I-].CC[N+](CC)(CC)CC": 7,
+          "[Na+].[Cl-]": 34
+        }
+      }
+    },
+    {
+      "filename": "alkene_reactions_yield_70to79.json",
+      "total_reactions": 1266,
+      "reactions_with_removed_electrolytes": 978,
+      "total_catalysts_removed": 50,
+      "total_reagents_removed": 947,
+      "removed_electrolytes": {
+        "catalysts": {
+          "CC[N+](CC)(CC)CC.[Cl-]": 7,
+          "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 19,
+          "[Cl-].CCCC[N+](CCCC)(CCCC)CCCC": 2,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 10,
+          "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 2,
+          "[Li+].[O-]Cl(=O)(=O)=O": 7,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[Br-]": 1,
+          "CC[N+](CC)(CC)CC.F[P-](F)(F)(F)(F)F": 1,
+          "CCCC[N+](CCCC)(CCCC)CCCC.CC([O-])=O": 1
+        },
+        "reagents": {
+          "CCCC[N+](CCCC)(CCCC)CCCC.CC([O-])=O": 37,
+          "[B-](F)(F)(F)F.CC[N+](CC)(CC)CC": 44,
+          "CC[N+](CC)(CC)CC.[Cl-]": 17,
+          "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 329,
+          "[Li+].[O-]Cl(=O)(=O)=O": 102,
+          "CC[N+](CC)(CC)CC.F[P-](F)(F)(F)(F)F": 25,
+          "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 73,
+          "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F": 114,
+          "[Na+].[Cl-]": 34,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[Br-]": 54,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 21,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O": 51,
+          "[I-].CC[N+](CC)(CC)CC": 5,
+          "CC[N+](CC)(CC)CC.[Br-]": 8,
+          "CC[N+](CC)(CC)CC.[O-]Cl(=O)(=O)=O": 13,
+          "[Li+].[B-](F)(F)(F)F": 10,
+          "[Cl-].CCCC[N+](CCCC)(CCCC)CCCC": 7,
+          "[Cl-].CC[N+](CC)(CC)CC": 2,
+          "[Li+].F[P-](F)(F)(F)(F)F": 1
+        }
+      }
+    },
+    {
+      "filename": "alkene_reactions_yield_80to89.json",
+      "total_reactions": 1075,
+      "reactions_with_removed_electrolytes": 820,
+      "total_catalysts_removed": 37,
+      "total_reagents_removed": 802,
+      "removed_electrolytes": {
+        "catalysts": {
+          "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O": 1,
+          "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 9,
+          "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 2,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 9,
+          "[Cl-].CCCC[N+](CCCC)(CCCC)CCCC": 3,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[Br-]": 1,
+          "CC[N+](CC)(CC)CC.[Cl-]": 3,
+          "[Li+].[O-]Cl(=O)(=O)=O": 5,
+          "CCCC[N+](CCCC)(CCCC)CCCC.CC([O-])=O": 4
+        },
+        "reagents": {
+          "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 86,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 20,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[Br-]": 49,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O": 33,
+          "[Li+].[O-]Cl(=O)(=O)=O": 84,
+          "[B-](F)(F)(F)F.CC[N+](CC)(CC)CC": 27,
+          "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 290,
+          "[I-].CC[N+](CC)(CC)CC": 12,
+          "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F": 99,
+          "CC[N+](CC)(CC)CC.F[P-](F)(F)(F)(F)F": 17,
+          "CC[N+](CC)(CC)CC.[Br-]": 14,
+          "[Cl-].CCCC[N+](CCCC)(CCCC)CCCC": 6,
+          "[Na+].[Cl-]": 15,
+          "CC[N+](CC)(CC)CC.[Cl-]": 4,
+          "CC[N+](CC)(CC)CC.[O-]Cl(=O)(=O)=O": 6,
+          "CCCC[N+](CCCC)(CCCC)CCCC.CC([O-])=O": 29,
+          "[Cl-].CC[N+](CC)(CC)CC": 4,
+          "[Li+].[B-](F)(F)(F)F": 7
+        }
+      }
+    },
+    {
+      "filename": "alkene_reactions_yield_90to100.json",
+      "total_reactions": 453,
+      "reactions_with_removed_electrolytes": 293,
+      "total_catalysts_removed": 15,
+      "total_reagents_removed": 287,
+      "removed_electrolytes": {
+        "catalysts": {
+          "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 6,
+          "[Li+].[O-]Cl(=O)(=O)=O": 4,
+          "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 2,
+          "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F": 1,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 2
+        },
+        "reagents": {
+          "[Na+].[Cl-]": 5,
+          "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 22,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[Br-]": 21,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O": 18,
+          "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F": 30,
+          "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 122,
+          "[B-](F)(F)(F)F.CC[N+](CC)(CC)CC": 9,
+          "CC[N+](CC)(CC)CC.[O-]Cl(=O)(=O)=O": 8,
+          "CC[N+](CC)(CC)CC.[Br-]": 6,
+          "[Li+].[O-]Cl(=O)(=O)=O": 31,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 7,
+          "CC[N+](CC)(CC)CC.F[P-](F)(F)(F)(F)F": 2,
+          "CCCC[N+](CCCC)(CCCC)CCCC.CC([O-])=O": 3,
+          "[I-].CC[N+](CC)(CC)CC": 2,
+          "[Cl-].CCCC[N+](CCCC)(CCCC)CCCC": 1
+        }
+      }
+    },
+    {
+      "filename": "alkene_reactions_yield_below10.json",
+      "total_reactions": 253,
+      "reactions_with_removed_electrolytes": 190,
+      "total_catalysts_removed": 23,
+      "total_reagents_removed": 173,
+      "removed_electrolytes": {
+        "catalysts": {
+          "CC[N+](CC)(CC)CC.[Cl-]": 17,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 2,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[Br-]": 2,
+          "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 1,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O": 1
+        },
+        "reagents": {
+          "CC[N+](CC)(CC)CC.[Cl-]": 19,
+          "[B-](F)(F)(F)F.CCCC[N+](CCCC)(CCCC)CCCC": 41,
+          "CC[N+](CC)(CC)CC.F[P-](F)(F)(F)(F)F": 6,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 19,
+          "[B-](F)(F)(F)F.CC[N+](CC)(CC)CC": 14,
+          "[Li+].O.O.O.[O-][Cl](=O)(=O)=O": 16,
+          "[Na+].[Cl-]": 3,
+          "[I-].CC[N+](CC)(CC)CC": 1,
+          "[Cl-].CC[N+](CC)(CC)CC": 2,
+          "CCCC[N+](CCCC)(CCCC)CCCC.CC([O-])=O": 35,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[O-]Cl(=O)(=O)=O": 1,
+          "[Cl-].CCCC[N+](CCCC)(CCCC)CCCC": 1,
+          "CCCC[N+](CCCC)(CCCC)CCCC.[Br-]": 4,
+          "[Li+].[O-]Cl(=O)(=O)=O": 9,
+          "CCCC[N+](CCCC)(CCCC)CCCC.F[P-](F)(F)(F)(F)F": 2
+        }
+      }
+    }
+  ]
+}

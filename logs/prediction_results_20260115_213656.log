@@ -1,0 +1,281 @@
+================================================================================
+Module 4 - Step 2: 反应条件预测结果
+================================================================================
+预测时间: 2026-01-15 21:36:56
+
+【反应信息】
+反应物: ['C1(C=CC=CC=1)C=C', 'C1(C=CC=CC=1)O', 'CNC']
+产物: C1(C=CC=CC=1)C(OC1C=CC=CC=1)CCNC
+反应式: C1(C=CC=CC=1)C=C.C1(C=CC=CC=1)O.CNC>>C1(C=CC=CC=1)C(OC1C=CC=CC=1)CCNC
+核心原子索引: [0, 1, 2, 3]
+
+================================================================================
+【预测结果】从 5000 条候选条件中筛选 Top 10
+================================================================================
+
+━━━━━━ 排名 #1 ━━━━━━
+预测产率: 92.4%
+
+【电极组合】
+  阳极 (Anode):   graphite
+  阴极 (Cathode): graphite
+
+【溶剂 (Solvent)】
+  名称:  MeCN
+  SMILES: CC#N
+
+【电解质 (Electrolyte)】
+  名称:  KBr
+  SMILES: [K+].[Br-]
+
+【试剂 (Reagent)】
+  名称:  HOAc
+  SMILES: CC(=O)O
+
+【催化剂 (Catalyst)】
+  名称:  ZnCl2
+  SMILES: [Zn+2].[Cl-].[Cl-]
+
+【电化学模式】: CPE
+
+━━━━━━ 排名 #2 ━━━━━━
+预测产率: 92.3%
+
+【电极组合】
+  阳极 (Anode):   graphite
+  阴极 (Cathode): graphite
+
+【溶剂 (Solvent)】
+  名称:  H2O
+  SMILES: O
+
+【电解质 (Electrolyte)】
+  名称:  LiBr
+  SMILES: [Li+].[Br-]
+
+【试剂 (Reagent)】
+  名称:  None
+  SMILES: N/A
+
+【催化剂 (Catalyst)】
+  名称:  I2
+  SMILES: II
+
+【电化学模式】: CPE
+
+━━━━━━ 排名 #3 ━━━━━━
+预测产率: 92.2%
+
+【电极组合】
+  阳极 (Anode):   reticulated vitreous carbon
+  阴极 (Cathode): graphite
+
+【溶剂 (Solvent)】
+  名称:  DMF
+  SMILES: CN(C)C=O
+
+【电解质 (Electrolyte)】
+  名称:  NaBr
+  SMILES: [Na+].[Br-]
+
+【试剂 (Reagent)】
+  名称:  TFE
+  SMILES: OCC(F)(F)F
+
+【催化剂 (Catalyst)】
+  名称:  Pd(OAc)2
+  SMILES: CC(=O)O[Pd]OC(=O)C
+
+【电化学模式】: CCE
+
+━━━━━━ 排名 #4 ━━━━━━
+预测产率: 92.2%
+
+【电极组合】
+  阳极 (Anode):   carbon
+  阴极 (Cathode): carbon
+
+【溶剂 (Solvent)】
+  名称:  MeCN/H2O
+  SMILES: CC#N.O
+
+【电解质 (Electrolyte)】
+  名称:  TBAPF6
+  SMILES: CCCC[N+](CCCC)(CCCC)CCCC.[P-](F)(F)(F)(F)(F)F
+
+【试剂 (Reagent)】
+  名称:  NaOAc
+  SMILES: [Na+].CC([O-])=O
+
+【催化剂 (Catalyst)】
+  名称:  None
+  SMILES: N/A
+
+【电化学模式】: CPE
+
+━━━━━━ 排名 #5 ━━━━━━
+预测产率: 92.0%
+
+【电极组合】
+  阳极 (Anode):   reticulated vitreous carbon
+  阴极 (Cathode): graphite
+
+【溶剂 (Solvent)】
+  名称:  HFIP
+  SMILES: OC(C(F)(F)F)C(F)(F)F
+
+【电解质 (Electrolyte)】
+  名称:  NaBr
+  SMILES: [Na+].[Br-]
+
+【试剂 (Reagent)】
+  名称:  TFA
+  SMILES: OC(=O)C(F)(F)F
+
+【催化剂 (Catalyst)】
+  名称:  Rh2(OAc)4
+  SMILES: N/A
+
+【电化学模式】: CCE
+
+━━━━━━ 排名 #6 ━━━━━━
+预测产率: 91.9%
+
+【电极组合】
+  阳极 (Anode):   reticulated vitreous carbon
+  阴极 (Cathode): graphite
+
+【溶剂 (Solvent)】
+  名称:  MeCN/H2O
+  SMILES: CC#N.O
+
+【电解质 (Electrolyte)】
+  名称:  LiBr
+  SMILES: [Li+].[Br-]
+
+【试剂 (Reagent)】
+  名称:  HFIP
+  SMILES: OC(C(F)(F)F)C(F)(F)F
+
+【催化剂 (Catalyst)】
+  名称:  Rh2(OAc)4
+  SMILES: N/A
+
+【电化学模式】: CCE
+
+━━━━━━ 排名 #7 ━━━━━━
+预测产率: 91.6%
+
+【电极组合】
+  阳极 (Anode):   reticulated vitreous carbon
+  阴极 (Cathode): graphite
+
+【溶剂 (Solvent)】
+  名称:  DCM
+  SMILES: ClCCl
+
+【电解质 (Electrolyte)】
+  名称:  KBr
+  SMILES: [K+].[Br-]
+
+【试剂 (Reagent)】
+  名称:  HFIP
+  SMILES: OC(C(F)(F)F)C(F)(F)F
+
+【催化剂 (Catalyst)】
+  名称:  Pd(OAc)2
+  SMILES: CC(=O)O[Pd]OC(=O)C
+
+【电化学模式】: CCE
+
+━━━━━━ 排名 #8 ━━━━━━
+预测产率: 91.5%
+
+【电极组合】
+  阳极 (Anode):   graphite
+  阴极 (Cathode): graphite
+
+【溶剂 (Solvent)】
+  名称:  Acetone
+  SMILES: CC(=O)C
+
+【电解质 (Electrolyte)】
+  名称:  LiClO4
+  SMILES: [Li+].[O-][Cl](=O)(=O)=O
+
+【试剂 (Reagent)】
+  名称:  None
+  SMILES: N/A
+
+【催化剂 (Catalyst)】
+  名称:  I2
+  SMILES: II
+
+【电化学模式】: CPE
+
+━━━━━━ 排名 #9 ━━━━━━
+预测产率: 91.4%
+
+【电极组合】
+  阳极 (Anode):   platinum
+  阴极 (Cathode): platinum wire
+
+【溶剂 (Solvent)】
+  名称:  HFIP
+  SMILES: OC(C(F)(F)F)C(F)(F)F
+
+【电解质 (Electrolyte)】
+  名称:  NaI
+  SMILES: [Na+].[I-]
+
+【试剂 (Reagent)】
+  名称:  HOAc
+  SMILES: CC(=O)O
+
+【催化剂 (Catalyst)】
+  名称:  FeCl3
+  SMILES: [Fe+3].[Cl-].[Cl-].[Cl-]
+
+【电化学模式】: CPE
+
+━━━━━━ 排名 #10 ━━━━━━
+预测产率: 91.3%
+
+【电极组合】
+  阳极 (Anode):   reticulated vitreous carbon
+  阴极 (Cathode): graphite
+
+【溶剂 (Solvent)】
+  名称:  DMF
+  SMILES: CN(C)C=O
+
+【电解质 (Electrolyte)】
+  名称:  NaI
+  SMILES: [Na+].[I-]
+
+【试剂 (Reagent)】
+  名称:  HFIP
+  SMILES: OC(C(F)(F)F)C(F)(F)F
+
+【催化剂 (Catalyst)】
+  名称:  FeCl3
+  SMILES: [Fe+3].[Cl-].[Cl-].[Cl-]
+
+【电化学模式】: CPE
+
+========================================================================================================================
+【汇总表格】
+========================================================================================================================
+Rank  Yield     Solvent        Electrolyte    Reagent     Catalyst    Anode          Cathode        Mode  
+------------------------------------------------------------------------------------------------------------------------
+1     92.4%     MeCN           KBr            HOAc        ZnCl2       graphite       graphite       CPE   
+2     92.3%     H2O            LiBr           None        I2          graphite       graphite       CPE   
+3     92.2%     DMF            NaBr           TFE         Pd(OAc)2    reticulated v  graphite       CCE   
+4     92.2%     MeCN/H2O       TBAPF6         NaOAc       None        carbon         carbon         CPE   
+5     92.0%     HFIP           NaBr           TFA         Rh2(OAc)4   reticulated v  graphite       CCE   
+6     91.9%     MeCN/H2O       LiBr           HFIP        Rh2(OAc)4   reticulated v  graphite       CCE   
+7     91.6%     DCM            KBr            HFIP        Pd(OAc)2    reticulated v  graphite       CCE   
+8     91.5%     Acetone        LiClO4         None        I2          graphite       graphite       CPE   
+9     91.4%     HFIP           NaI            HOAc        FeCl3       platinum       platinum wire  CPE   
+10    91.3%     DMF            NaI            HFIP        FeCl3       reticulated v  graphite       CPE   
+========================================================================================================================

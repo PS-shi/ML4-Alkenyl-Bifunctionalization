@@ -1,0 +1,39 @@
+{
+  "reactant_smiles": [
+    "C1(C=CC=CC=1)C=C",
+    "C1(C=CC=CC=1)O",
+    "CNC"
+  ],
+  "product_smiles": "C1(C=CC=CC=1)C(OC1C=CC=CC=1)CCNC",
+  "reaction_smiles": "C1(C=CC=CC=1)C=C.C1(C=CC=CC=1)O.CNC>>C1(C=CC=CC=1)C(OC1C=CC=CC=1)CCNC",
+  "mapped_smiles": "[c:1]1([CH:10]=[CH2:19])[cH:2][cH:3][cH:4][cH:5][cH:6]1.[c:9]1([OH:21])[cH:11][cH:12][cH:13][cH:14][cH:20]1.[NH:17]([CH3:18])[CH3:22]>>[c:1]1([CH:7]([O:8][c:9]2[cH:10][cH:11][cH:12][cH:13][cH:14]2)[CH2:15][CH2:16][NH:17][CH3:18])[cH:2][cH:3][cH:4][cH:5][cH:6]1",
+  "core_atom_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11
+  ],
+  "core_atom_map_nums": [
+    1,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14,
+    15,
+    16,
+    17
+  ],
+  "num_core_atoms": 10,
+  "mapping_method": "rxnmapper",
+  "timestamp": "20260115_215118",
+  "config_file": "",
+  "visualization_file": "logs/reaction_mapping_20260115_215118.png"
+}

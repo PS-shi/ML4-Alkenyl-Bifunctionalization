@@ -1,0 +1,17 @@
+{
+  "original_reaction": "C1(C=CC=CC=1)C=C.C1(C=CC=CC=1)O.CNC>>C1(C=CC=CC=1)C(OC1C=CC=CC=1)CCNC",
+  "reactant_smiles": [
+    "C1(C=CC=CC=1)C=C",
+    "C1(C=CC=CC=1)O",
+    "CNC"
+  ],
+  "product_smiles": "C1(C=CC=CC=1)C(OC1C=CC=CC=1)CCNC",
+  "mapped_reaction": "C1(C=CC=CC=1)[CH:7]=[CH2:15].C1(C=CC=CC=1)[OH:8].[CH3:16][NH:17][CH3:18]>>[c:1]1([CH:7]([O:8][c:9]2[cH:10][cH:11][cH:12][cH:13][cH:14]2)[CH2:15][CH2:16][NH:17][CH3:18])[cH:2][cH:3][cH:4][cH:5][cH:6]1",
+  "mapped_product_smiles": "[c:1]1([CH:7]([O:8][c:9]2[cH:10][cH:11][cH:12][cH:13][cH:14]2)[CH2:15][CH2:16][NH:17][CH3:18])[cH:2][cH:3][cH:4][cH:5][cH:6]1",
+  "confidence": 0.5,
+  "num_atoms": 18,
+  "visualization_path": "logs/product_atoms_20260115_211552.png",
+  "success": true,
+  "error_message": "",
+  "timestamp": "20260115_211552"
+}

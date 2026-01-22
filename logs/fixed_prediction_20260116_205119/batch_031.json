@@ -1,0 +1,415 @@
+{
+  "batch_idx": 31,
+  "timestamp": "2026-01-16T22:42:39.250320",
+  "range": {
+    "catalyst_range": "61-80",
+    "reagent_range": "91-120"
+  },
+  "fixed_conditions": {
+    "anode": "graphite",
+    "cathode": "platinum",
+    "mode": "CCE"
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "predicted_yield": 90.42546844482422,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 2,
+      "predicted_yield": 89.89725494384766,
+      "catalyst": "catalyst_75",
+      "reagent": "reagent_97",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 3,
+      "predicted_yield": 89.32869720458984,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_1"
+    },
+    {
+      "rank": 4,
+      "predicted_yield": 89.19768524169922,
+      "catalyst": "catalyst_62",
+      "reagent": "reagent_94",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 5,
+      "predicted_yield": 89.19287109375,
+      "catalyst": "catalyst_62",
+      "reagent": "reagent_94",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 6,
+      "predicted_yield": 89.12728881835938,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 7,
+      "predicted_yield": 88.90788269042969,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_120",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 8,
+      "predicted_yield": 88.81668090820312,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_5",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 9,
+      "predicted_yield": 88.68425750732422,
+      "catalyst": "catalyst_70",
+      "reagent": "reagent_94",
+      "solvent": "solvent_3",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 10,
+      "predicted_yield": 88.64090728759766,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_1"
+    },
+    {
+      "rank": 11,
+      "predicted_yield": 88.58731842041016,
+      "catalyst": "catalyst_75",
+      "reagent": "reagent_97",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 12,
+      "predicted_yield": 88.54702758789062,
+      "catalyst": "catalyst_62",
+      "reagent": "reagent_120",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 13,
+      "predicted_yield": 88.422119140625,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_5",
+      "electrolyte": "electrolyte_1"
+    },
+    {
+      "rank": 14,
+      "predicted_yield": 88.33561706542969,
+      "catalyst": "catalyst_75",
+      "reagent": "reagent_120",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 15,
+      "predicted_yield": 88.2628173828125,
+      "catalyst": "catalyst_64",
+      "reagent": "reagent_94",
+      "solvent": "solvent_3",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 16,
+      "predicted_yield": 87.96704864501953,
+      "catalyst": "catalyst_62",
+      "reagent": "reagent_94",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_3"
+    },
+    {
+      "rank": 17,
+      "predicted_yield": 87.87171173095703,
+      "catalyst": "catalyst_75",
+      "reagent": "reagent_97",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_1"
+    },
+    {
+      "rank": 18,
+      "predicted_yield": 87.83785247802734,
+      "catalyst": "catalyst_75",
+      "reagent": "reagent_97",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_1"
+    },
+    {
+      "rank": 19,
+      "predicted_yield": 87.8338623046875,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_120",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 20,
+      "predicted_yield": 87.82848358154297,
+      "catalyst": "catalyst_62",
+      "reagent": "reagent_94",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 21,
+      "predicted_yield": 87.6766586303711,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_94",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 22,
+      "predicted_yield": 87.64981842041016,
+      "catalyst": "catalyst_66",
+      "reagent": "reagent_94",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 23,
+      "predicted_yield": 87.4792251586914,
+      "catalyst": "catalyst_76",
+      "reagent": "reagent_94",
+      "solvent": "solvent_5",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 24,
+      "predicted_yield": 87.4197769165039,
+      "catalyst": "catalyst_64",
+      "reagent": "reagent_94",
+      "solvent": "solvent_3",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 25,
+      "predicted_yield": 87.39865112304688,
+      "catalyst": "catalyst_63",
+      "reagent": "reagent_94",
+      "solvent": "solvent_3",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 26,
+      "predicted_yield": 87.34452056884766,
+      "catalyst": "catalyst_76",
+      "reagent": "reagent_94",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 27,
+      "predicted_yield": 87.057373046875,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_120",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 28,
+      "predicted_yield": 87.04744720458984,
+      "catalyst": "catalyst_75",
+      "reagent": "reagent_120",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 29,
+      "predicted_yield": 87.02749633789062,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_2"
+    },
+    {
+      "rank": 30,
+      "predicted_yield": 86.97921752929688,
+      "catalyst": "catalyst_62",
+      "reagent": "reagent_94",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_3"
+    },
+    {
+      "rank": 31,
+      "predicted_yield": 86.9518814086914,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_2"
+    },
+    {
+      "rank": 32,
+      "predicted_yield": 86.9390640258789,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_120",
+      "solvent": "solvent_3",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 33,
+      "predicted_yield": 86.91575622558594,
+      "catalyst": "catalyst_62",
+      "reagent": "reagent_120",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 34,
+      "predicted_yield": 86.88257598876953,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_104",
+      "solvent": "solvent_3",
+      "electrolyte": "electrolyte_1"
+    },
+    {
+      "rank": 35,
+      "predicted_yield": 86.85595703125,
+      "catalyst": "catalyst_75",
+      "reagent": "reagent_94",
+      "solvent": "solvent_9",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 36,
+      "predicted_yield": 86.8431396484375,
+      "catalyst": "catalyst_63",
+      "reagent": "reagent_120",
+      "solvent": "solvent_3",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 37,
+      "predicted_yield": 86.80660247802734,
+      "catalyst": "catalyst_64",
+      "reagent": "reagent_94",
+      "solvent": "solvent_3",
+      "electrolyte": "electrolyte_1"
+    },
+    {
+      "rank": 38,
+      "predicted_yield": 86.80165100097656,
+      "catalyst": "catalyst_62",
+      "reagent": "reagent_94",
+      "solvent": "solvent_5",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 39,
+      "predicted_yield": 86.77281188964844,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_2",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 40,
+      "predicted_yield": 86.7665023803711,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_20",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 41,
+      "predicted_yield": 86.7158432006836,
+      "catalyst": "catalyst_75",
+      "reagent": "reagent_97",
+      "solvent": "solvent_5",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 42,
+      "predicted_yield": 86.65955352783203,
+      "catalyst": "catalyst_75",
+      "reagent": "reagent_120",
+      "solvent": "solvent_13",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 43,
+      "predicted_yield": 86.63987731933594,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_15",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 44,
+      "predicted_yield": 86.63690948486328,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_120",
+      "solvent": "solvent_5",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 45,
+      "predicted_yield": 86.61307525634766,
+      "catalyst": "catalyst_66",
+      "reagent": "reagent_94",
+      "solvent": "solvent_5",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 46,
+      "predicted_yield": 86.5442886352539,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_94",
+      "solvent": "solvent_3",
+      "electrolyte": "electrolyte_5"
+    },
+    {
+      "rank": 47,
+      "predicted_yield": 86.50714111328125,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_8",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 48,
+      "predicted_yield": 86.4828109741211,
+      "catalyst": "catalyst_76",
+      "reagent": "reagent_94",
+      "solvent": "solvent_2",
+      "electrolyte": "electrolyte_4"
+    },
+    {
+      "rank": 49,
+      "predicted_yield": 86.45771026611328,
+      "catalyst": "catalyst_70",
+      "reagent": "reagent_94",
+      "solvent": "solvent_3",
+      "electrolyte": "electrolyte_1"
+    },
+    {
+      "rank": 50,
+      "predicted_yield": 86.45257568359375,
+      "catalyst": "catalyst_65",
+      "reagent": "reagent_97",
+      "solvent": "solvent_19",
+      "electrolyte": "electrolyte_4"
+    }
+  ]
+}
