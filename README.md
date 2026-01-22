@@ -1,6 +1,6 @@
-# Electrosynth-GAT
+# ML4-Alkenyl-Bifunctionalization
 
-**电化学合成产率预测系统** —— 基于图注意力网络的烯烃双官能化反应产率预测
+**电化学烯烃双官能化反应机器学习预测系统** —— 基于图注意力网络(GATv2)的产率预测
 
 ---
 
@@ -34,7 +34,7 @@ Yield Prediction (产率预测)
 ## 项目结构
 
 ```
-ML4Akyl-Bifun_260112/
+ML4Akyl-Bifun/
 ├── main.py                           # 主程序入口
 ├── src/
 │   ├── __init__.py
